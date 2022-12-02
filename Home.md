@@ -1,4 +1,4 @@
-> ## Webship JS
+> ## What is Webship JS
 > for automated testing
 
 
