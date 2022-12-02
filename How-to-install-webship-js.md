@@ -1,0 +1,10 @@
+Before installing webship-js, if you don’t have a project, you can initialize npm project
+`npm init`
+to test using webship-js steps
+
+## Install webship-js on your project root path
+### Using Yarn:
+`yarn add webship-js`
+### OR
+### Using NPM:
+`npm install webship-js`
