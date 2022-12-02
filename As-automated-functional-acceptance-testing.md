@@ -1,0 +1,1 @@
+How to use webship JS as automated functional acceptance testing
