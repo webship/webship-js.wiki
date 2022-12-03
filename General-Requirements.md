@@ -1,7 +1,16 @@
 > General requirements before installing webship js Apply for once
 
-### 1. Install nodejs
-_Ubuntu/debian_
+### * Install npm
+Ubuntu/debian
+
+`sudo apt install npm`
+
+Other platforms:
+
+Install npm from [Installing npm](https://docs.npmjs.com/cli/v9/commands/npm-install)
+
+### * Install nodejs
+Ubuntu/debian
 
 `sudo apt install nodejs`
 
@@ -9,7 +18,7 @@ Other platforms:
 
 Install nodejs from [Installing Nodejs](https://nodejs.org/en/download/package-manager/)
 
-### 2. Install yarn
+### * Install yarn
 _Ubuntu_
 
 `sudo npm install yarn`
@@ -17,6 +26,7 @@ _Ubuntu_
 Other platforms:
 
 Install yarn from [Yarn Installation](https://classic.yarnpkg.com/en/docs/install#debian-stable)
+
 ### 3. Install Java
 _Ubuntu_
 
