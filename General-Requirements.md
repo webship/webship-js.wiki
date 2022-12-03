@@ -1,11 +1,22 @@
 > General requirements before installing webship js Apply for once
 
-### 1. Install node js
+### 1. Install nodejs
+_Ubuntu_
 `sudo apt install nodejs`
+Other platforms:
+Install nodejs from [Installing Nodejs](https://nodejs.org/en/download/package-manager/)
+
 ### 2. Install yarn
+_Ubuntu_
 `sudo npm install yarn`
+Other platforms:
+Install yarn from [Yarn Installation](https://classic.yarnpkg.com/en/docs/install#debian-stable)
 ### 3. Install Java
+_Ubuntu_
 `sudo apt install java`
+Other platforms:
+[Java JDK installation](https://docs.oracle.com/en/java/javase/11/install/overview-jdk-installation.html#GUID-8677A77F-231A-40F7-98B9-1FD0B48C346A)
+
 ### 4. Download latest chrome driver
 ```
 CHROME_DRIVER_VERSION=$(wget -qO- chromedriver.storage.googleapis.com/LATEST_RELEASE);
