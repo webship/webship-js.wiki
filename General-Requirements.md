@@ -1,7 +1,7 @@
 > General requirements before installing webship js Apply for once
 
 ### 1. Install nodejs
-_Ubuntu_
+_Ubuntu/debian_
 
 `sudo apt install nodejs`
 
