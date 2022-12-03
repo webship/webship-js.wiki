@@ -1,2 +1,2 @@
-## As automated functional acceptance testing
-## As step definitions calling command lines
+## Automated functional acceptance testing
+## Step definitions calling command lines
