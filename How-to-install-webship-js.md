@@ -3,10 +3,11 @@ Before installing webship-js, if you don’t have a project, you can initialize 
 to test using webship-js steps
 
 ## Install webship-js on your project root path
-### Using Yarn
-`yarn add webship-js`
-
-**OR**
 
 ### Using NPM
 `npm install webship-js`
+
+**OR**
+
+### Using Yarn
+`yarn add webship-js`
