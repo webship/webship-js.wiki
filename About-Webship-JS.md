@@ -2,7 +2,7 @@
 
 ***
 
-## Webship JS dependencies
+## Webship JS Dependencies
 * Using JavaScript implementation of [Cucumber](https://github.com/cucumber/cucumber-js).
 * Runs on [maintained versions](https://github.com/nodejs/Release) of Node.js.
 * Scripts by [Nightwatch](https://github.com/nightwatchjs/nightwatch).
