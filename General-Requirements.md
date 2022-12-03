@@ -1,4 +1,4 @@
-> Apply for once
+> General requirements before installing webship js Apply for once
 
 ### 1. Install node js
 `sudo apt install nodejs`
