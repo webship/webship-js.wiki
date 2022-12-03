@@ -2,9 +2,8 @@
 * ### [About Webship-js](https://github.com/webship/webship-js/wiki/About-Webship-JS)
 
 # Installation
-General requirements before installing webship-js
-
-Install webship-js
+* [General Requirements](https://github.com/webship/webship-js/wiki/General-Requirements)
+* [Install Webship-js](https://github.com/webship/webship-js/wiki/Install-Webship-js)
 
 # Running a test
 Local test
