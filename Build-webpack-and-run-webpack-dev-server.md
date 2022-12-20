@@ -7,12 +7,10 @@ The webpack and webpack-dev-server packages have been added to the package.json 
 **`yarn install`**
 
 
-***
 Webpack build has been added to scripts in the package.json file to build the main.js file while
 
 **`yarn build`**
 
-***
 
 And runs webpack server:
 
