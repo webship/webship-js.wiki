@@ -11,3 +11,6 @@ to test using webship-js steps
 
 ### Using Yarn
 `yarn add webship-js`
+
+## Then let yarn install all packages that exist in package.json file:
+`yarn install`
