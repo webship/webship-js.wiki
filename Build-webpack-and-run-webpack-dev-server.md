@@ -6,15 +6,11 @@ The webpack and webpack-dev-server packages have been added to the package.json 
 
 **`yarn install`**
 
-![webpack-packages](https://user-images.githubusercontent.com/97450723/208688890-8ba120fb-2d75-4cb2-bd8e-e9112ea8cf4e.png)
-
 
 ***
 Webpack build has been added to scripts in the package.json file to build the main.js file while
 
 **`yarn build`**
-
-![webpack-build](https://user-images.githubusercontent.com/97450723/208689120-2ed9622c-c200-4fd6-b39c-5b0cb9961057.png)
 
 ***
 
