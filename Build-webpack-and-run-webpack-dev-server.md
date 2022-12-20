@@ -6,14 +6,15 @@ The webpack and webpack-dev-server packages have been added to the package.json 
 
 **`yarn install`**
 
-![Webpack packages](/home/tasneem/Pictures/Screenshots/webpack-packages.png)
+![webpack-packages](https://user-images.githubusercontent.com/97450723/208688890-8ba120fb-2d75-4cb2-bd8e-e9112ea8cf4e.png)
+
 
 ***
 Webpack build has been added to scripts in the package.json file to build the main.js file while
 
 **`yarn build`**
 
-![Webpack build](/home/tasneem/Pictures/Screenshots/webpack-build.png)
+![webpack-build](https://user-images.githubusercontent.com/97450723/208689120-2ed9622c-c200-4fd6-b39c-5b0cb9961057.png)
 
 ***
 
@@ -23,8 +24,9 @@ And runs webpack server:
 
 to have a virtual host link, something like
 
-![Webpack virtual host](/home/tasneem/Pictures/Screenshots/webpack-virtual-host.png)
+![webpack-virtual-host](https://user-images.githubusercontent.com/97450723/208689179-9d493c8f-f726-4429-afab-642580db1a6a.png)
 
 Ctrl + Click to show the main examples page.
 
-![Webpack main page](/home/tasneem/Pictures/Screenshots/webpack-main-page.png)
+![webpack-main-page](https://user-images.githubusercontent.com/97450723/208689230-b890d09f-b18a-4f07-9d39-a8e6bc632bc7.png)
+
