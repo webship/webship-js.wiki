@@ -11,6 +11,8 @@ Local test
 Remote test
 
 ## Examples
+* ### [Build webpack and run webpack dev server](https://github.com/webship/webship-js/wiki/Build-webpack-and-run-webpack-dev-server)
+
 Automated Functional Acceptance Testing
 
 Step definitions calling command lines
