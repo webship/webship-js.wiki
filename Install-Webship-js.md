@@ -15,3 +15,7 @@ to test using webship-js steps
 **Then let yarn install all packages that exist in package.json file:**
 
 `yarn install`
+
+**To show the step definitions examples page, use:**
+
+`yarn start`
