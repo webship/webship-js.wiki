@@ -1,5 +1,5 @@
 # Overview
-* ### [About Webship-js](https://github.com/webship/webship-js/wiki/About-Webship-JS)
+* ### [About Webship-js](https://github.com/webship/webship-js/wiki)
 
 # Installation
 * ### [General Requirements](https://github.com/webship/webship-js/wiki/General-Requirements)
