@@ -17,7 +17,6 @@ Automated Functional Acceptance Testing
 Step definitions calling command lines
 
 ## Features
-Using cucumber/pretty-cucumber
 
 Export json/html reports
 
