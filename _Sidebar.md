@@ -5,16 +5,10 @@
 * ### [General Requirements](https://github.com/webship/webship-js/wiki/General-Requirements)
 * ### [Install Webship-js](https://github.com/webship/webship-js/wiki/Install-Webship-js)
 
-# Running a test
+# Running Tests
 Local test
 
 Remote test
-
-## Examples
-
-Automated Functional Acceptance Testing
-
-Step definitions calling command lines
 
 ## Features
 
